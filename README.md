@@ -57,7 +57,7 @@ const gaurang = {
     <td>💬</td><td>Ask me about <strong>LLMs, C/C++ Systems, React/Next.js, IoT</strong></td>
   </tr>
   <tr>
-    <td>🏆</td><td>Solved <strong>400+ DSA problems</strong> and interned virtually at <strong>JPMorgan Chase & Goldman Sachs</strong></td>
+    <td>🏆</td><td>Solved <strong>600+ DSA problems</strong> and interned virtually at <strong>JPMorgan Chase & Goldman Sachs</strong></td>
   </tr>
 </table>
 
@@ -177,7 +177,7 @@ const gaurang = {
 
 <br/>
 
-<p><strong>500+ DSA problems solved</strong> 🏆</p>
+<p><strong>600+ DSA problems solved</strong> 🏆</p>
 
 </div>
 
@@ -248,7 +248,7 @@ const gaurang = {
 
 <table>
   <tr>
-    <td>🎯</td><td>Solved <strong>300+ DSA Problems</strong> on <a href="https://leetcode.com/u/gaurangmundhra/">LeetCode</a></td>
+    <td>🎯</td><td>Solved <strong>600+ DSA Problems</strong> on <a href="https://leetcode.com/u/gaurangmundhra/">LeetCode</a></td>
   </tr>
   <tr>
     <td>🏦</td><td>Completed Virtual Internships with <strong>JPMorgan Chase & Co.</strong> and <strong>Goldman Sachs</strong></td>
